@@ -311,10 +311,6 @@
                         <input type="checkbox" id="deepseek" value="deepseek">
                         <label for="deepseek">DeepSeek</label>
                     </div>
-                    <div class="chatbot-item manual">
-                        <input type="checkbox" id="phind" value="phind">
-                        <label for="phind">Phind</label>
-                    </div>
                 </div>
             </div>
         </div>
@@ -392,12 +388,11 @@
             'copilot': 'https://copilot.microsoft.com/?q=',
             'gemini': 'https://gemini.google.com/?q=',
             'kimi': 'https://kimi.ai/?q=',
-            'deepseek': 'https://chat.deepseek.com/?q=',
-            'phind': 'https://www.phind.com/?q='
+            'deepseek': 'https://chat.deepseek.com/?q='
         };
         
         // Lista de chatbots que requieren pegado manual
-        const manualChatbots = ['copilot', 'gemini', 'kimi', 'deepseek', 'phind'];
+        const manualChatbots = ['copilot', 'gemini', 'kimi', 'deepseek'];
         
         // Detectar idioma del navegador
         let currentLang = navigator.language.startsWith('ca') ? 'ca' : 'es';
